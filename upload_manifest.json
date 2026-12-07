@@ -5,11 +5,6 @@
     "sha256": "62d8b4a48f3ed4ce048a4e9274a28e4b5c87261a7f3133f6d017f3cbcec59c6d"
   },
   {
-    "path": "Chapters/chapter4.tex",
-    "bytes": 142882,
-    "sha256": "369bac4e67de035503e9160b0f69ee6551400f9a2f365012fc9ead5a609972b9"
-  },
-  {
     "path": "fig/C4_ABcoupling.png",
     "bytes": 61903,
     "sha256": "1b3a8ed6bd74e228c5f4fab056a1d88f8bd1a879ba008df7e986452d33c5a728"
@@ -121,13 +116,13 @@
   },
   {
     "path": "main.pdf",
-    "bytes": 6363839,
-    "sha256": "438b4deee41a3a17e670bd2405d850528828de47c5d1b578d1be15acc4c87dfb"
+    "bytes": 6363729,
+    "sha256": "377907db96b6a56260c663c0e20a09ef84293c57ee17dcbe9028f32453200bd0"
   },
   {
     "path": "main.tex",
-    "bytes": 1548,
-    "sha256": "f45215b084998948f5d411dbeacb052d0b9c7d620eca644aa835b7f0b283cb89"
+    "bytes": 146791,
+    "sha256": "b4de665f1bd7176eacb5f61e99a4ce750813244fd553fcad273b575f537bf971"
   },
   {
     "path": "mathematica/BCtotallarge01_eta0.07spinnearesteffectnewnew3.mx",

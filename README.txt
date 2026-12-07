@@ -2,7 +2,7 @@ Moiré magnons: note, LaTeX and Mathematica reproduction
 
 Contents
 - main.pdf: compiled research note.
-- main.tex, Chapters/, Style.sty, References.bib and fig/: LaTeX sources and figures.
+- main.tex (including the complete body), Style.sty, References.bib and fig/: LaTeX sources and figures.
 - mathematica/main.nb: integrated reproduction notebook with all code embedded.
 - mathematica/figure_1_21.nb: single-layer and moiré Hamiltonians, spin Nernst calculations,
   import of the saved Berry-curvature cache, and plotting.
