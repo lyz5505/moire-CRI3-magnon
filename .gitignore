@@ -1,0 +1,10 @@
+.build/
+*.aux
+*.bcf
+*.blg
+*.idx
+*.log
+*.out
+*.run.xml
+*.toc
+*.synctex.gz

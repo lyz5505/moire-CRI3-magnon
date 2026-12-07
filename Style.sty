@@ -1,0 +1,219 @@
+\ProvidesPackage{Style}
+\usepackage{setspace}
+\usepackage[font=small,justification=justified,margin=0cm]{caption}
+% \usepackage{tocstyle}
+% \usetocstyle{standard}
+\setlength{\parskip}{0\baselineskip}
+\usepackage{subfiles}
+\usepackage{import}
+\usepackage{makeidx}
+\usepackage{tabularx}
+\makeindex
+\usepackage[
+]{hyperref}
+\hypersetup{
+	bookmarks,
+	colorlinks=true,
+	allcolors=black,%PineGreen,
+	linktocpage,
+	pagebackref,
+}
+
+\usepackage[utf8]{inputenc}
+\usepackage[main=english]{babel}
+\usepackage[T1,T5]{fontenc}
+%\usepackage{fancyhdr}
+%\pagestyle{fancy}
+\usepackage{dirtytalk}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{amsthm}
+\usepackage{physics}
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{graphicx}
+\graphicspath{ {Images/} }
+\usepackage[dvipsnames]{xcolor}
+
+\usepackage[stable,perpage]{footmisc}
+\renewcommand{\thefootnote}{\fnsymbol{footnote}}
+\usepackage{hhline}
+\usepackage{multirow}
+\usepackage{rotating}
+\usepackage{blkarray, bigstrut} %
+\usepackage{dcolumn}
+\usepackage{dsfont}
+\usepackage{empheq}
+\usepackage{dcolumn}% Align table columns on decimal point
+\usepackage{bm}% bold math
+\allowdisplaybreaks
+
+\newcommand*\mySingleParHangFrom[1]{%
+	\par
+	\@hangfrom{{#1}\enspace}%
+	\ignorespaces
+}
+
+\newenvironment*{myHangFrom}[1]{%
+	\par
+	\addpenalty{-\@lowpenalty}%
+	\addvspace\bigskipamount
+	\def\par{% first half of "\@setpar"
+		{\@@par}%
+		\hangafter \z@
+		\def\par{{\@@par}}%
+	}%
+	\def\@par{{\@@par}}% second half of "\@setpar"
+	\@hangfrom{\textbf{#1}\enspace}%
+	\ignorespaces
+}{%
+	\@@par
+	\addpenalty{-\@lowpenalty}%
+	\addvspace\bigskipamount
+}
+
+
+\makeatletter
+\def\bbordermatrix#1{\begingroup \m@th
+	\@tempdima 4.75\p@
+	\setbox\z@\vbox{%
+		\def\cr{\crcr\noalign{\kern2\p@\global\let\cr\endline}}%
+		\ialign{$##$\hfil\kern2\p@\kern\@tempdima&\thinspace\hfil$##$\hfil
+			&&\quad\hfil$##$\hfil\crcr
+			\omit\strut\hfil\crcr\noalign{\kern-\baselineskip}%
+			#1\crcr\omit\strut\cr}}%
+	\setbox\tw@\vbox{\unvcopy\z@\global\setbox\@ne\lastbox}%
+	\setbox\tw@\hbox{\unhbox\@ne\unskip\global\setbox\@ne\lastbox}%
+	\setbox\tw@\hbox{$\kern\wd\@ne\kern-\@tempdima\left[\kern-\wd\@ne
+		\global\setbox\@ne\vbox{\box\@ne\kern2\p@}%
+		\vcenter{\kern-\ht\@ne\unvbox\z@\kern-\baselineskip}\,\right]$}%
+	\null\;\vbox{\kern\ht\@ne\box\tw@}\endgroup}
+\makeatother
+\newcommand\scalemath[2]{\scalebox{#1}{\mbox{\ensuremath{\displaystyle #2}}}}
+
+\usepackage[most]{tcolorbox}
+\newtcbox{\mymath}[1][]{%
+	nobeforeafter,
+	math upper, 
+	tcbox raise base,
+	enhanced,
+	arc=0pt,
+	boxrule=0pt,
+	#1}
+\newenvironment{Box0}{\begin{empheq}[box=\mymath]{align} }{ \end{empheq}}
+\newenvironment{Box1}{\begin{tcolorbox}[
+		width=\textwidth,
+		nobeforeafter,
+		boxrule=0pt,
+		arc=0pt,
+		auto outer arc,
+		boxsep=0pt,]}{\end{tcolorbox}}
+\newenvironment{Box2}{\begin{tcolorbox}[
+		breakable,
+		width=\textwidth,
+		arc=0pt,
+		boxrule=0pt,
+		auto outer arc,
+		]}{\end{tcolorbox}}
+
+\makeatletter
+\def\my@tag@font{\normalsize}
+\def\maketag@@@#1{\hbox{\m@th\normalfont\my@tag@font#1}}
+\let\amsmath@eqref\eqref
+\renewcommand\eqref[1]{{\let\my@tag@font\relax\amsmath@eqref{#1}}}
+\makeatother
+%\usepackage{natbib}
+%\bibliographystyle{apsrev4-2}
+\usepackage[nottoc]{tocbibind}
+\usepackage[
+backend=biber,
+style=numeric-comp,
+%citestyle=authoryear,
+natbib=true,
+url=false, 
+doi=false,
+isbn=false,
+eprint=false,,
+hyperref=true,
+date=year,
+sorting=anyt,%none,%anyt,
+defernumbers=true,
+firstinits=true,
+]{biblatex}
+\addbibresource{References.bib}
+\DeclareCiteCommand{\footcite}[\mkbibfootnote]
+{\usebibmacro{cite:init}%
+	\usebibmacro{prenote}}
+{\usebibmacro{citeindex}%
+	\printtext[brackets]{\usebibmacro{cite:comp}}}
+{\multicitedelim}
+{\usebibmacro{cite:dump}%
+	\usebibmacro{postnote}}
+
+
+\DeclareFieldFormat{doilink}{\iffieldundef{doi}{#1}{\href{http://dx.doi.org/\thefield{doi}}{#1}}}
+\DeclareFieldFormat[article,periodical]{volume}{\mkbibbold{#1}}
+\DeclareFieldFormat[article,periodical]{journaltitle}{#1}
+\DeclareFieldFormat[article,periodical]{pages}{#1}
+
+\usepackage{xpatch}
+\xpatchbibdriver{article}
+{\usebibmacro{journal+issuetitle}%
+	\newunit
+	\usebibmacro{byeditor+others}%
+	\newunit
+	\usebibmacro{note+pages}}
+{\printtext[doilink]{%
+		\usebibmacro{journal+issuetitle}%
+		\newunit
+		\usebibmacro{byeditor+others}%
+		\newunit
+		\usebibmacro{note+pages}}}
+{}{}
+
+\newcommand{\xibf}{\boldsymbol{\xi}}
+\newcommand{\sigbf}{\boldsymbol{\sigma}}
+\newcommand{\kbf}{\mathbf{k}}
+\newcommand{\Kbf}{\mathbf{K}}
+\newcommand{\Ktx}{\text{K}}
+\newcommand{\Mtx}{\text{M}}
+\newcommand{\Gbf}{\mathbf{G}}
+\newcommand{\gbf}{\mathbf{g}}
+\newcommand{\Ebf}{\mathbf{E}}
+\newcommand{\Mbf}{\mathbf{M}}
+\newcommand{\Ecal}{\mathcal{E}}
+\newcommand{\Abf}{\mathbf{A}}
+\newcommand{\Bbf}{\mathbf{B}}
+\newcommand{\Omegabf}{\mathbf{\Omega}}
+\newcommand{\Vbf}{\mathbf{V}}
+\newcommand{\rbf}{\mathbf{r}}
+\newcommand{\tbf}{\mathbf{t}}
+\newcommand{\xbf}{\mathbf{x}}
+\newcommand{\ybf}{\mathbf{y}}
+\newcommand{\pbf}{\mathbf{p}}
+\newcommand{\abf}{\mathbf{a}}
+\newcommand{\pibf}{\mathbf{\pi}}
+\newcommand{\vbf}{\mathbf{v}}
+\newcommand{\Hbf}{\mathbf{H}}
+\newcommand{\Rbf}{\mathbf{R}}
+\newcommand{\qbf}{\mathbf{q}}
+\newcommand{\aabf}{\mathbf{a}}
+\newcommand{\RCal}{\boldsymbol{\mathcal{R}}}
+\newcommand{\Rcal}{\mathcal{R}}
+\newcommand{\Acal}{\mathcal{A}}
+\newcommand{\ACal}{\boldsymbol{\mathcal{A}}}
+\renewcommand\qedsymbol{$\square$}
+\def\ie{{\it i.e.},\ }
+\def\eg{{\it e.g.}\ }
+\newcommand{\kk}{\mathbf{k}}
+\newcommand{\rr}{\mathbf{r}}
+\newcommand{\gs}{\mathbf{g}}
+\newcommand{\GG}{\mathbf{G}}
+\newcommand{\bb}{\mathbf{b}}
+\newcommand{\RR}{\mathbf{R}}
+\newcommand{\KK}{\mathbf{K}}
+\newcommand{\qs}{\mathbf{q}}
+\newcommand{\aaa}{\mathbf{a}}
+\newcommand{\addCXL}[1]{{\bf \color{red} #1}}
+\newcommand{\addYZ}[1]{{\bf \color{YZ} #1}}

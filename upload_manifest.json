@@ -1,0 +1,172 @@
+[
+  {
+    "path": "build.ps1",
+    "bytes": 533,
+    "sha256": "62d8b4a48f3ed4ce048a4e9274a28e4b5c87261a7f3133f6d017f3cbcec59c6d"
+  },
+  {
+    "path": "Chapters/chapter4.tex",
+    "bytes": 142882,
+    "sha256": "369bac4e67de035503e9160b0f69ee6551400f9a2f365012fc9ead5a609972b9"
+  },
+  {
+    "path": "fig/C4_ABcoupling.png",
+    "bytes": 61903,
+    "sha256": "1b3a8ed6bd74e228c5f4fab056a1d88f8bd1a879ba008df7e986452d33c5a728"
+  },
+  {
+    "path": "fig/C4_all_stacking.png",
+    "bytes": 238889,
+    "sha256": "dddac54eb1e184593bebcb06a5ed95ade7061bdeb51a191a59b329b50be06e11"
+  },
+  {
+    "path": "fig/C4_bilayer_configuration.png",
+    "bytes": 44137,
+    "sha256": "abc189b76446928e997f59e69498912cd712395ade6e8e792993963cca471cc6"
+  },
+  {
+    "path": "fig/C4_coupling.png",
+    "bytes": 161013,
+    "sha256": "cb62b67afed5b22184ac33eac266f61bfdad08891840cdd0664edb1c678c9b5f"
+  },
+  {
+    "path": "fig/C4_dispersion.png",
+    "bytes": 152831,
+    "sha256": "4c48f08ef9611178e7b32776591e90eff938397ffc3ca0a3293b2a4c2bceb823"
+  },
+  {
+    "path": "fig/C4_DM.png",
+    "bytes": 57649,
+    "sha256": "ceb0a8e52479cf1813cdb322c5c8fc325c767021f3ec5c3f19ca56e3c4482ca9"
+  },
+  {
+    "path": "fig/C4_effective_potential.png",
+    "bytes": 536662,
+    "sha256": "a0d33335884051cf2b880e686dba5a1c780e167122ceb8100833aedcb6bb872c"
+  },
+  {
+    "path": "fig/C4_Efourier.png",
+    "bytes": 1178761,
+    "sha256": "3709fa4ad3614b49008fa82d8b19706b53020ba5514a5323f5a61f11f0d03305"
+  },
+  {
+    "path": "fig/C4_energy_difference.png",
+    "bytes": 746169,
+    "sha256": "77fddfd1ec4eca6a186f53200a21702bd2d4ff1b2d46096d9b24bbfc13d9addc"
+  },
+  {
+    "path": "fig/C4_energy_difference2.png",
+    "bytes": 156365,
+    "sha256": "7a6d2f0a6fc3229b491cce3c09aebecf8df8d801b137301dd7a44830ee849820"
+  },
+  {
+    "path": "fig/C4_KG.png",
+    "bytes": 80275,
+    "sha256": "ec33d9453ff5a55c263db401f83d8599031058dc46852d70ed6cbf1af313b510"
+  },
+  {
+    "path": "fig/C4_local.png",
+    "bytes": 157018,
+    "sha256": "a8fe8a6d503a6d2dabfa1007a1753c7f551e53b570e04b12a09fe427e0e0f4e2"
+  },
+  {
+    "path": "fig/C4_path K1.png",
+    "bytes": 69090,
+    "sha256": "393ce024e44a10acabbd4ce076f04f174bd62c8ca00d02a05aff62a0f0528027"
+  },
+  {
+    "path": "fig/C4_path K2.png",
+    "bytes": 91343,
+    "sha256": "5161ddbe688451040c5087a800db408a1569aff2771a125fc19c460e5910eaa1"
+  },
+  {
+    "path": "fig/C4_potential.png",
+    "bytes": 536662,
+    "sha256": "a0d33335884051cf2b880e686dba5a1c780e167122ceb8100833aedcb6bb872c"
+  },
+  {
+    "path": "fig/C4_Realspacedis.png",
+    "bytes": 282575,
+    "sha256": "4e1e076a08f9fde9020e5dff7dbce5eeba4b73965a2ce2c8d25f1201ae7610ca"
+  },
+  {
+    "path": "fig/C4_side view.png",
+    "bytes": 911847,
+    "sha256": "dc5469a154de0b46434b44b334c193652e4f204ef73723a859c3e4640d6dde76"
+  },
+  {
+    "path": "fig/C4_single.png",
+    "bytes": 5576,
+    "sha256": "252e0f6cc27dbd46d8e41c67aedb2e7f9c68cf341e455e6b8d4c62c383de3dc8"
+  },
+  {
+    "path": "fig/C4_srtucture.png",
+    "bytes": 317880,
+    "sha256": "ab192a41e0cc72ce93d072d554838556e12f01099daf50c675142a10fff33453"
+  },
+  {
+    "path": "fig/C4_stacking.png",
+    "bytes": 607662,
+    "sha256": "ae1cda2c869e47304867bc6d53abef7b1be7327941c1f26d7063e206683e7dcb"
+  },
+  {
+    "path": "fig/C4_structure2.png",
+    "bytes": 167084,
+    "sha256": "f716c0ecb3a0e1a4d76d9748a5f202cce41176395ed4af00847e1663d0fb201a"
+  },
+  {
+    "path": "fig/C4_variousangle.png",
+    "bytes": 108112,
+    "sha256": "0cdda590f04cb5b7cf74969dcd71ecc07120a916a038ef5128dadb3736c2a8ac"
+  },
+  {
+    "path": "main.pdf",
+    "bytes": 6363839,
+    "sha256": "438b4deee41a3a17e670bd2405d850528828de47c5d1b578d1be15acc4c87dfb"
+  },
+  {
+    "path": "main.tex",
+    "bytes": 1548,
+    "sha256": "f45215b084998948f5d411dbeacb052d0b9c7d620eca644aa835b7f0b283cb89"
+  },
+  {
+    "path": "mathematica/BCtotallarge01_eta0.07spinnearesteffectnewnew3.mx",
+    "bytes": 504056545,
+    "sha256": "de5fb8741ccb3a3cfd4911fde99574986edf74a892f73dfe651ea011ce9f2188"
+  },
+  {
+    "path": "mathematica/figure_1_21.nb",
+    "bytes": 24592,
+    "sha256": "59ad05df9bfebfad0149fb2a2805bde50e4cab75a6152487c2f983f0f810f273"
+  },
+  {
+    "path": "mathematica/main.nb",
+    "bytes": 9333402,
+    "sha256": "256c7cf5e20c15d88c02d2ece011cfac51b164f7840f38166d2ee1bef78b7125"
+  },
+  {
+    "path": "mathematica/output/fig_1_06.png",
+    "bytes": 1071612,
+    "sha256": "13c6fc6412194eac1f12922f8a726c66c281948dfe665ca0fbc2444a3fc2ab74"
+  },
+  {
+    "path": "mathematica/output/fig_1_07.png",
+    "bytes": 262231,
+    "sha256": "ed638d8b27a5483e12d70322b9ae39b59fc45ff03879c315850a828e78525bd3"
+  },
+  {
+    "path": "mathematica/output/fig_1_19.png",
+    "bytes": 353994,
+    "sha256": "973ddbf7ce0ddd2d414161432e33ff2bfe7a795796bb39b8b97457ba432adc61"
+  },
+  {
+    "path": "References.bib",
+    "bytes": 181066,
+    "sha256": "74ca6dccc5f18ac4125a040f43ec2acadd956cf4f9861278f6816572ccb44463"
+  },
+  {
+    "path": "Style.sty",
+    "bytes": 5697,
+    "sha256": "0ef10090e8b2a19d988a005e5f5000f9177c9e2afbf77dbf7f1e52a7a3ee2548"
+  }
+]

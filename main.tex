@@ -1,0 +1,56 @@
+% !BIB program = biber
+\documentclass[12pt,oneside]{report}
+\usepackage[fontsize=12]{scrextend}
+\usepackage[a4paper,margin=1.5cm,bindingoffset=1.5cm]{geometry}
+\usepackage{amssymb}
+\usepackage{dsfont}
+% bbm omitted: this chapter does not use its commands. 
+\usepackage{float}
+\usepackage{diagbox}
+\usepackage{booktabs}
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{3}
+\PassOptionsToPackage{backend=biber,style=numeric-comp,sorting=none,sortcites=true,language=english}{biblatex}
+\providecommand{\IfFormatAtLeastF}[2]{\IfFormatAtLeastTF{#1}{}{#2}}
+\usepackage{Style}
+\usepackage{amsmath}
+\usepackage{textcomp}
+\usepackage{textcomp}
+% This chapter uses siunitx only for \si{\angstrom}.
+% Render that unit directly to support the installed 2023 LaTeX kernel.
+\newcommand{\angstrom}{\text{\AA}}
+\newcommand{\si}[1]{#1}
+\renewbibmacro{in:}{}
+
+\ExecuteBibliographyOptions{sorting=none,sortcites=true}
+
+\addbibresource{References.bib}
+\usepackage{booktabs}
+\usepackage{setspace}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{ragged2e}
+\usepackage[
+nomain,
+acronyms,
+symbols,
+nohypertypes={symbols},
+nonumberlist,
+nopostdot,
+]{glossaries}
+\title{Magnons in Twisted Bilayer CrI$_3$}
+\author{Yunzhe Liu}
+\date{August 10, 2026}
+
+
+\begin{document}
+\setlength{\parskip}{0.5em}
+\onehalfspacing
+\tableofcontents
+\clearpage
+\setcounter{chapter}{0}
+\input{Chapters/chapter4.tex}
+\printbibliography[title={Bibliography},heading=bibintoc]
+\end{document}
